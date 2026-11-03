@@ -3,11 +3,11 @@
   <groupId>org.cyborgcats.frc</groupId>
   <artifactId>CyborgCatsLib-java</artifactId>
   <versioning>
-    <latest>v2026.2.1-beta-2</latest>
-    <release>v2026.2.1-beta-2</release>
+    <latest>v2027.0.1-alpha-7</latest>
+    <release>v2027.0.1-alpha-7</release>
     <versions>
-      <version>v2026.2.1-beta-2</version>
+      <version>v2027.0.1-alpha-7</version>
     </versions>
-    <lastUpdated>20261010025247</lastUpdated>
+    <lastUpdated>20261103000331</lastUpdated>
   </versioning>
 </metadata>
