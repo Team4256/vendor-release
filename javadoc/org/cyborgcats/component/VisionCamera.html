@@ -64,6 +64,7 @@ loadScripts(document, 'script');</script>
 <ol class="toc-list">
 <li><a href="#updateInputs()" tabindex="0">updateInputs()</a></li>
 <li><a href="#getUnreadResults()" tabindex="0">getUnreadResults()</a></li>
+<li><a href="#getAllUnreadEstimates()" tabindex="0">getAllUnreadEstimates()</a></li>
 <li><a href="#getInputs()" tabindex="0">getInputs()</a></li>
 </ol>
 </li>
@@ -115,17 +116,20 @@ AdvantageKit logging.</div>
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../io/vision/VisionCameraIO.VisionCameraInputs.html" title="class in org.cyborgcats.io.vision">VisionCameraIO.VisionCameraInputs</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getInputs()" class="member-name-link">getInputs</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../vision/AprilTagEstimate.html" title="class in org.cyborgcats.vision">AprilTagEstimate</a>[]</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllUnreadEstimates()" class="member-name-link">getAllUnreadEstimates</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../io/vision/VisionCameraIO.VisionCameraInputs.html" title="class in org.cyborgcats.io.vision">VisionCameraIO.VisionCameraInputs</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getInputs()" class="member-name-link">getInputs</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Refreshes and returns this camera's inputs, logging them as a side effect.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../vision/VisionResult.html" title="class in org.cyborgcats.vision">VisionResult</a>[]</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getUnreadResults()" class="member-name-link">getUnreadResults</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#updateInputs()" class="member-name-link">updateInputs</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../vision/VisionResult.html" title="class in org.cyborgcats.vision">VisionResult</a>[]</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getUnreadResults()" class="member-name-link">getUnreadResults</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#updateInputs()" class="member-name-link">updateInputs</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Reads and logs vision camera data via AdvantageKit.</div>
 </div>
 </div>
@@ -186,6 +190,18 @@ Inputs are logged under <code>"Vision/&lt;name&gt;"</code>.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>all vision pose measurements accumulated since the last call, in capture order</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="getAllUnreadEstimates()">
+<h3>getAllUnreadEstimates</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../vision/AprilTagEstimate.html" title="class in org.cyborgcats.vision">AprilTagEstimate</a>[]</span>&nbsp;<span class="element-name">getAllUnreadEstimates</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>all april tag estimates accumulated since the last call, in capture order</dd>
 </dl>
 </div>
 </section>

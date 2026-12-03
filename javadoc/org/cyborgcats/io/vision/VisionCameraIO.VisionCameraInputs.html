@@ -67,6 +67,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#tagArea" tabindex="0">tagArea</a></li>
 <li><a href="#tagCount" tabindex="0">tagCount</a></li>
 <li><a href="#connected" tabindex="0">connected</a></li>
+<li><a href="#processedFps" tabindex="0">processedFps</a></li>
 <li><a href="#estimate" tabindex="0">estimate</a></li>
 <li><a href="#estimatedRobotPose" tabindex="0">estimatedRobotPose</a></li>
 <li><a href="#tagTargets" tabindex="0">tagTargets</a></li>
@@ -142,28 +143,33 @@ loadScripts(document, 'script');</script>
 <div class="block">Fiducial IDs of all detected AprilTags.</div>
 </div>
 <div class="col-first even-row-color"><code>double</code></div>
-<div class="col-second even-row-color"><code><a href="#reprojectionError" class="member-name-link">reprojectionError</a></code></div>
+<div class="col-second even-row-color"><code><a href="#processedFps" class="member-name-link">processedFps</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">Mean reprojection error of the pose solve (pixels).</div>
+<div class="block">Frames per second that made it through detection, over the last second.</div>
 </div>
 <div class="col-first odd-row-color"><code>double</code></div>
-<div class="col-second odd-row-color"><code><a href="#tagArea" class="member-name-link">tagArea</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#reprojectionError" class="member-name-link">reprojectionError</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">Total on-screen area of detected tags as a fraction of the image area.</div>
-</div>
-<div class="col-first even-row-color"><code>int</code></div>
-<div class="col-second even-row-color"><code><a href="#tagCount" class="member-name-link">tagCount</a></code></div>
-<div class="col-last even-row-color">
-<div class="block">Number of AprilTags used in the pose estimate.</div>
-</div>
-<div class="col-first odd-row-color"><code>org.wpilib.math.geometry.Pose3d[]</code></div>
-<div class="col-second odd-row-color"><code><a href="#tagTargets" class="member-name-link">tagTargets</a></code></div>
-<div class="col-last odd-row-color">
-<div class="block">Field poses of the tags that contributed to the most recent valid estimate.</div>
+<div class="block">Mean reprojection error of the pose solve (pixels).</div>
 </div>
 <div class="col-first even-row-color"><code>double</code></div>
-<div class="col-second even-row-color"><code><a href="#timestamp" class="member-name-link">timestamp</a></code></div>
+<div class="col-second even-row-color"><code><a href="#tagArea" class="member-name-link">tagArea</a></code></div>
 <div class="col-last even-row-color">
+<div class="block">Total on-screen area of detected tags as a fraction of the image area.</div>
+</div>
+<div class="col-first odd-row-color"><code>int</code></div>
+<div class="col-second odd-row-color"><code><a href="#tagCount" class="member-name-link">tagCount</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">Number of AprilTags used in the pose estimate.</div>
+</div>
+<div class="col-first even-row-color"><code>org.wpilib.math.geometry.Pose3d[]</code></div>
+<div class="col-second even-row-color"><code><a href="#tagTargets" class="member-name-link">tagTargets</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Field poses of the tags that contributed to the most recent valid estimate.</div>
+</div>
+<div class="col-first odd-row-color"><code>double</code></div>
+<div class="col-second odd-row-color"><code><a href="#timestamp" class="member-name-link">timestamp</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Capture timestamp of the frame, in seconds (FPGA/local time base).</div>
 </div>
 </div>
@@ -270,6 +276,16 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">connected</span></div>
 <div class="block">Whether the camera is reachable on the network.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="processedFps">
+<h3>processedFps</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">processedFps</span></div>
+<div class="block">Frames per second that made it through detection, over the last second. 0 for IOs that
+don't measure it.</div>
 </div>
 </section>
 </li>

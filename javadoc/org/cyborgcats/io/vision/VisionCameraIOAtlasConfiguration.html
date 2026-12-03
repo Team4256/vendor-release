@@ -87,7 +87,7 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements <a href="VisionCameraIOConfiguration.html" title="interface in org.cyborgcats.io.vision">VisionCameraIOConfiguration</a></span></div>
 <div class="block"><a href="VisionCameraIOConfiguration.html" title="interface in org.cyborgcats.io.vision"><code>VisionCameraIOConfiguration</code></a> for an Atlas-based vision camera. Builds either a real
-<a href="VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIOAtlas</code></a> or, in simulation, a <a href="VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIOSim</code></a> using the same
+<a href="VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIOAtlas</code></a> or, in simulation, a <a href="VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIONapaSim</code></a> using the same
 physical camera parameters.</div>
 </div>
 </section>
@@ -133,7 +133,8 @@ physical camera parameters.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#buildSim()" class="member-name-link">buildSim</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds the simulated IO implementation for this configuration.</div>
+<div class="block">Builds a <a href="VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIONapaSim</code></a>: the native NAPA detector on PhotonVision-rendered
+frames.</div>
 </div>
 </div>
 </div>
@@ -215,8 +216,8 @@ physical camera parameters.</div>
 <h3>buildSim</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></span>&nbsp;<span class="element-name">buildSim</span>()</div>
-<div class="block"><span class="description-from-type-label">Description copied from interface:&nbsp;<code><a href="../IOConfiguration.html#buildSim()">IOConfiguration</a></code></span></div>
-<div class="block">Builds the simulated IO implementation for this configuration.</div>
+<div class="block">Builds a <a href="VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIONapaSim</code></a>: the native NAPA detector on PhotonVision-rendered
+frames.</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="../IOConfiguration.html#buildSim()">buildSim</a></code>&nbsp;in interface&nbsp;<code><a href="../IOConfiguration.html" title="interface in org.cyborgcats.io">IOConfiguration</a>&lt;<a href="VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a>&gt;</code></dd>

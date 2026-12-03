@@ -1,7 +1,7 @@
 {
     "fileName": "CyborgCatsLib.json",
     "name": "CyborgCatsLib",
-    "version": "v2027.0.1-alpha-7",
+    "version": "v2027.1.2",
     "wpilibYear": "2027_alpha7",
     "uuid": "296f44c4-6d46-4889-a371-96f869983139",
     "mavenUrls": [
@@ -12,14 +12,14 @@
         {
             "groupId": "org.cyborgcats.frc",
             "artifactId": "CyborgCatsLib-java",
-            "version": "v2027.0.1-alpha-7"
+            "version": "v2027.1.2"
         }
     ],
     "jniDependencies": [
         {
             "groupId": "org.cyborgcats.frc",
             "artifactId": "CyborgCatsLib-cpp",
-            "version": "v2027.0.1-alpha-7",
+            "version": "v2027.1.2",
             "skipInvalidPlatforms": true,
             "isJar": false,
             "validPlatforms": [
@@ -35,7 +35,7 @@
         {
             "groupId": "org.cyborgcats.frc",
             "artifactId": "CyborgCatsLib-cpp",
-            "version": "v2027.0.1-alpha-7",
+            "version": "v2027.1.2",
             "libName": "vision",
             "headerClassifier": "headers",
             "sharedLibrary": false,

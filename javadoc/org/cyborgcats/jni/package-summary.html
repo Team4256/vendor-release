@@ -67,7 +67,7 @@ loadScripts(document, 'script');</script>
 <ul class="summary-list">
 <li>
 <div id="class-summary">
-<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="class-summary-tab0" role="tab" aria-selected="true" aria-controls="class-summary.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary', 2)" class="active-table-tab">All Classes and Interfaces</button><button id="class-summary-tab2" role="tab" aria-selected="false" aria-controls="class-summary.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary-tab2', 2)" class="table-tab">Classes</button><button id="class-summary-tab4" role="tab" aria-selected="false" aria-controls="class-summary.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary-tab4', 2)" class="table-tab">Record Classes</button></div>
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="class-summary-tab0" role="tab" aria-selected="true" aria-controls="class-summary.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary', 2)" class="active-table-tab">All Classes and Interfaces</button><button id="class-summary-tab2" role="tab" aria-selected="false" aria-controls="class-summary.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary-tab2', 2)" class="table-tab">Classes</button><button id="class-summary-tab3" role="tab" aria-selected="false" aria-controls="class-summary.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary-tab3', 2)" class="table-tab">Enum Classes</button><button id="class-summary-tab4" role="tab" aria-selected="false" aria-controls="class-summary.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('class-summary', 'class-summary-tab4', 2)" class="table-tab">Record Classes</button></div>
 <div id="class-summary.tabpanel" role="tabpanel" aria-labelledby="class-summary-tab0">
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Class</div>
@@ -83,6 +83,27 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color class-summary class-summary-tab4"><a href="AprilTagEstimatorJNI.Target.html" title="class in org.cyborgcats.jni">AprilTagEstimatorJNI.Target</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab4">
 <div class="block">Per-tag detection data carried within an <a href="AprilTagEstimatorJNI.AprilTagEstimate.html" title="class in org.cyborgcats.jni"><code>AprilTagEstimatorJNI.AprilTagEstimate</code></a>.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="NapaDetectorJNI.html" title="class in org.cyborgcats.jni">NapaDetectorJNI</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">JNI binding for the native NAPA AprilTag detector (<code>NapaDetector</code> in the <code>vision</code>
+library).</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="block">Java handle to a native <code>UsbCamera</code> in the <code>vision</code> library: a USB camera captured
+with cscore in grayscale, with the NAPA AprilTag detector run on every frame on its own native
+thread.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="UsbCameraJNI.CameraMode.html" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab3">
+<div class="block">Native processing mode.</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="UsbCameraManagerJNI.html" title="class in org.cyborgcats.jni">UsbCameraManagerJNI</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="block">Java handle to a native <code>UsbCameraManager</code> in the <code>vision</code> library: owns a set of
+native USB cameras, keyed by device path, and with hot swap enabled discovers newly plugged
+cameras on its own native thread (checked once per second).</div>
 </div>
 </div>
 </div>

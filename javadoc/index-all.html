@@ -359,6 +359,14 @@ types and <a href="org/cyborgcats/jni/AprilTagEstimatorJNI.html" title="class in
 <dd>
 <div class="block">Global holder for the game's <code>Field</code>.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html" class="type-name-link" title="class in org.cyborgcats.vision">AprilTagFrame</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
+<dd>
+<div class="block">One processed camera frame: its capture timestamp and the AprilTags detected in it.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html#%3Cinit%3E(double,org.cyborgcats.vision.AprilTagDetections)" class="member-name-link">AprilTagFrame(double, AprilTagDetections)</a> - Constructor for record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagFrame.html" title="class in org.cyborgcats.vision">AprilTagFrame</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>AprilTagFrame</code> record class.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagTarget.html" class="type-name-link" title="class in org.cyborgcats.vision">AprilTagTarget</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
 <dd>
 <div class="block">Per-tag detail for a single AprilTag that contributed to an <a href="org/cyborgcats/vision/AprilTagEstimate.html" title="class in org.cyborgcats.vision"><code>AprilTagEstimate</code></a>: its
@@ -461,6 +469,10 @@ applied setpoint for the configured debounce time.</div>
 <dd>
 <div class="block">Creates an instance of a <code>Bounds</code> record class.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#brightnessPercent()" class="member-name-link">brightnessPercent()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-brightnessPercent"><code>brightnessPercent</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/io/IOConfiguration.html#build()" class="member-name-link">build()</a> - Method in interface org.cyborgcats.io.<a href="org/cyborgcats/io/IOConfiguration.html" title="interface in org.cyborgcats.io">IOConfiguration</a></dt>
 <dd>
 <div class="block">Builds either the real or simulated IO implementation, depending on <code>RobotBase.isReal()</code>.</div>
@@ -479,6 +491,8 @@ applied setpoint for the configured debounce time.</div>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOAtlasConfiguration.html#buildReal()" class="member-name-link">buildReal()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOAtlasConfiguration.html" title="class in org.cyborgcats.io.vision">VisionCameraIOAtlasConfiguration</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html#buildReal()" class="member-name-link">buildReal()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsbConfiguration</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/IOConfiguration.html#buildSim()" class="member-name-link">buildSim()</a> - Method in interface org.cyborgcats.io.<a href="org/cyborgcats/io/IOConfiguration.html" title="interface in org.cyborgcats.io">IOConfiguration</a></dt>
 <dd>
 <div class="block">Builds the simulated IO implementation for this configuration.</div>
@@ -492,6 +506,11 @@ applied setpoint for the configured debounce time.</div>
 <dt><a href="org/cyborgcats/io/sensor/gyro/GyroIOPigeon2Configuration.html#buildSim()" class="member-name-link">buildSim()</a> - Method in class org.cyborgcats.io.sensor.gyro.<a href="org/cyborgcats/io/sensor/gyro/GyroIOPigeon2Configuration.html" title="class in org.cyborgcats.io.sensor.gyro">GyroIOPigeon2Configuration</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOAtlasConfiguration.html#buildSim()" class="member-name-link">buildSim()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOAtlasConfiguration.html" title="class in org.cyborgcats.io.vision">VisionCameraIOAtlasConfiguration</a></dt>
+<dd>
+<div class="block">Builds a <a href="org/cyborgcats/io/vision/VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIONapaSim</code></a>: the native NAPA detector on PhotonVision-rendered
+frames.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html#buildSim()" class="member-name-link">buildSim()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsbConfiguration</a></dt>
 <dd>&nbsp;</dd>
 </dl>
 <h2 class="title" id="I:C">C</h2>
@@ -506,6 +525,19 @@ applied setpoint for the configured debounce time.</div>
 </dd>
 <dt><a href="org/cyborgcats/util/SlewRateLimiter.html#calculate(double)" class="member-name-link">calculate(double)</a> - Method in class org.cyborgcats.util.<a href="org/cyborgcats/util/SlewRateLimiter.html" title="class in org.cyborgcats.util">SlewRateLimiter</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html" class="type-name-link" title="class in org.cyborgcats.vision">CameraCalibrationResult</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
+<dd>
+<div class="block">Result of a native ChArUco calibration solve, run when a camera leaves
+<a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#CharucoCalibration"><code>UsbCameraJNI.CameraMode.CharucoCalibration</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#%3Cinit%3E(boolean,double,int,org.cyborgcats.vision.CameraResolution,java.util.Optional,java.util.Optional)" class="member-name-link">CameraCalibrationResult(boolean, double, int, CameraResolution, Optional, Optional)</a> - Constructor for record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>CameraCalibrationResult</code> record class.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#cameraMatrix()" class="member-name-link">cameraMatrix()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraCalibrationResult.html#param-cameraMatrix"><code>cameraMatrix</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/CameraMatrix.html" class="type-name-link" title="class in org.cyborgcats.vision">CameraMatrix</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
 <dd>
 <div class="block">Pinhole camera intrinsics: focal lengths and principal point, in pixels.</div>
@@ -522,9 +554,25 @@ applied setpoint for the configured debounce time.</div>
 <dd>
 <div class="block">Creates an instance of a <code>CameraResolution</code> record class.</div>
 </dd>
+<dt><a href="org/cyborgcats/subsystem/VisionSubsystem.html#cameras" class="member-name-link">cameras</a> - Variable in class org.cyborgcats.subsystem.<a href="org/cyborgcats/subsystem/VisionSubsystem.html" title="class in org.cyborgcats.subsystem">VisionSubsystem</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOSim.html#cameraSim" class="member-name-link">cameraSim</a> - Variable in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a></dt>
 <dd>
 <div class="block">The simulated camera; renders the raw grayscale frame for each processed result.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html" class="type-name-link" title="class in org.cyborgcats.vision">CharucoBoardConfig</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
+<dd>
+<div class="block">The ChArUco board used by <a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#CharucoCalibration"><code>UsbCameraJNI.CameraMode.CharucoCalibration</code></a>,
+applied with <a href="org/cyborgcats/jni/UsbCameraJNI.html#setCharucoBoardConfig(org.cyborgcats.vision.CharucoBoardConfig)"><code>UsbCameraJNI.setCharucoBoardConfig(CharucoBoardConfig)</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#%3Cinit%3E(int,int,float,float,int,int)" class="member-name-link">CharucoBoardConfig(int, int, float, float, int, int)</a> - Constructor for record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>CharucoBoardConfig</code> record class.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#CharucoCalibration" class="member-name-link">CharucoCalibration</a> - Enum constant in enum class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a></dt>
+<dd>
+<div class="block">Detect a ChArUco board and collect views automatically: a frame with the board detected
+well enough is added at most every 0.5 s, up to 60 views.</div>
 </dd>
 <dt><a href="org/cyborgcats/field/Bounds.html#clamp(org.wpilib.math.geometry.Translation2d)" class="member-name-link">clamp(Translation2d)</a> - Method in record class org.cyborgcats.field.<a href="org/cyborgcats/field/Bounds.html" title="class in org.cyborgcats.field">Bounds</a></dt>
 <dd>
@@ -533,6 +581,14 @@ applied setpoint for the configured debounce time.</div>
 <dt><a href="org/cyborgcats/jni/AprilTagEstimatorJNI.html#close()" class="member-name-link">close()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/AprilTagEstimatorJNI.html" title="class in org.cyborgcats.jni">AprilTagEstimatorJNI</a></dt>
 <dd>
 <div class="block">Releases the native estimator.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#close()" class="member-name-link">close()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>
+<div class="block">Stops the capture thread and frees the native camera.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraManagerJNI.html#close()" class="member-name-link">close()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraManagerJNI.html" title="class in org.cyborgcats.jni">UsbCameraManagerJNI</a></dt>
+<dd>
+<div class="block">Stops discovery, saves pending changes and destroys every camera the manager created.</div>
 </dd>
 <dt><a href="org/cyborgcats/vision/AprilTagEstimator.html#close()" class="member-name-link">close()</a> - Method in class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagEstimator.html" title="class in org.cyborgcats.vision">AprilTagEstimator</a></dt>
 <dd>
@@ -614,6 +670,10 @@ bounding region (inclusive).</div>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/AtlasVisionTargets.html#param-count"><code>count</code></a> record component.</div>
 </dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraManagerJNI.html#createCamera(java.lang.String,java.lang.String)" class="member-name-link">createCamera(String, String)</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraManagerJNI.html" title="class in org.cyborgcats.jni">UsbCameraManagerJNI</a></dt>
+<dd>
+<div class="block">Opens a camera and starts capturing on a native thread.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/CameraMatrix.html#cx()" class="member-name-link">cx()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraMatrix.html" title="class in org.cyborgcats.vision">CameraMatrix</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraMatrix.html#param-cx"><code>cx</code></a> record component.</div>
@@ -625,9 +685,33 @@ bounding region (inclusive).</div>
 </dl>
 <h2 class="title" id="I:D">D</h2>
 <dl class="index">
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#decisionMargin()" class="member-name-link">decisionMargin()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/NapaDetectorConfig.html#param-decisionMargin"><code>decisionMargin</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#DEFAULT" class="member-name-link">DEFAULT</a> - Static variable in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">The native defaults (C++ <code>CharucoBoardConfig{}</code>); keep the two in sync.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#DEFAULT" class="member-name-link">DEFAULT</a> - Static variable in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">The native defaults (C++ <code>NapaDetectorConfig{}</code>); keep the two in sync.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#DEFAULT" class="member-name-link">DEFAULT</a> - Static variable in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">The native defaults (C++ <code>UsbCameraConfig{}</code>, Thrifty cam mode); keep the two in sync.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagDetections.html#defaultEdgeMarginPx" class="member-name-link">defaultEdgeMarginPx</a> - Static variable in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagDetections.html" title="class in org.cyborgcats.vision">AprilTagDetections</a></dt>
 <dd>
 <div class="block">Default margin for <a href="org/cyborgcats/vision/AprilTagDetections.html#insideFrame(org.cyborgcats.vision.CameraResolution,double)"><code>AprilTagDetections.insideFrame(CameraResolution, double)</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/NapaDetectorJNI.html#detect(org.opencv.core.Mat)" class="member-name-link">detect(Mat)</a> - Static method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/NapaDetectorJNI.html" title="class in org.cyborgcats.jni">NapaDetectorJNI</a></dt>
+<dd>
+<div class="block">Detects tags in a grayscale frame.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIONapaSim.html#detect(org.photonvision.targeting.PhotonPipelineResult,boolean)" class="member-name-link">detect(PhotonPipelineResult, boolean)</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIONapaSim</a></dt>
+<dd>
+<div class="block">Runs NAPA on the rendered frame.</div>
 </dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOSim.html#detect(org.photonvision.targeting.PhotonPipelineResult,boolean)" class="member-name-link">detect(PhotonPipelineResult, boolean)</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a></dt>
 <dd>
@@ -637,13 +721,27 @@ bounding region (inclusive).</div>
 <dd>
 <div class="block">Returns the value of the <code>detections</code> record component.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html#detections()" class="member-name-link">detections()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagFrame.html" title="class in org.cyborgcats.vision">AprilTagFrame</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/AprilTagFrame.html#param-detections"><code>detections</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AtlasVisionTargets.html#detections()" class="member-name-link">detections()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AtlasVisionTargets.html" title="class in org.cyborgcats.vision">AtlasVisionTargets</a></dt>
 <dd>
 <div class="block">Unpacks this frame's populated slots into the JNI-facing detection type.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#dictionary()" class="member-name-link">dictionary()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CharucoBoardConfig.html#param-dictionary"><code>dictionary</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html#Disabled" class="member-name-link">Disabled</a> - Enum constant in enum class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html" title="enum class in org.cyborgcats.vision">UsbCameraConfig.PowerLine</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/component/Turret.TargetSolution.html#distanceMeters()" class="member-name-link">distanceMeters()</a> - Method in record class org.cyborgcats.component.<a href="org/cyborgcats/component/Turret.TargetSolution.html" title="class in org.cyborgcats.component">Turret.TargetSolution</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/component/Turret.TargetSolution.html#param-distanceMeters"><code>distanceMeters</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#distortion()" class="member-name-link">distortion()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraCalibrationResult.html#param-distortion"><code>distortion</code></a> record component.</div>
 </dd>
 <dt><a href="org/cyborgcats/vision/DistortionCoefficients.html" class="type-name-link" title="class in org.cyborgcats.vision">DistortionCoefficients</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
 <dd>
@@ -817,6 +915,10 @@ is integrated every loop iteration.</div>
 <dd>
 <div class="block">Indicates whether some other object is "equal to" this one.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagFrame.html" title="class in org.cyborgcats.vision">AprilTagFrame</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagTarget.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagTarget.html" title="class in org.cyborgcats.vision">AprilTagTarget</a></dt>
 <dd>
 <div class="block">Indicates whether some other object is "equal to" this one.</div>
@@ -829,6 +931,10 @@ is integrated every loop iteration.</div>
 <dd>
 <div class="block">Indicates whether some other object is "equal to" this one.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/CameraMatrix.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraMatrix.html" title="class in org.cyborgcats.vision">CameraMatrix</a></dt>
 <dd>
 <div class="block">Indicates whether some other object is "equal to" this one.</div>
@@ -837,7 +943,19 @@ is integrated every loop iteration.</div>
 <dd>
 <div class="block">Indicates whether some other object is "equal to" this one.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/DistortionCoefficients.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/DistortionCoefficients.html" title="class in org.cyborgcats.vision">DistortionCoefficients</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
 <dd>
 <div class="block">Indicates whether some other object is "equal to" this one.</div>
 </dd>
@@ -886,6 +1004,14 @@ is integrated every loop iteration.</div>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIO.VisionCameraInputs.html#estimatedRobotPose" class="member-name-link">estimatedRobotPose</a> - Variable in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIO.VisionCameraInputs.html" title="class in org.cyborgcats.io.vision">VisionCameraIO.VisionCameraInputs</a></dt>
 <dd>
 <div class="block">Robot-space pose estimate for the most recent valid frame (camera estimate with robotToCamera applied).</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#exposureAuto()" class="member-name-link">exposureAuto()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-exposureAuto"><code>exposureAuto</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#exposurePercent()" class="member-name-link">exposurePercent()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-exposurePercent"><code>exposurePercent</code></a> record component.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:F">F</h2>
@@ -942,6 +1068,10 @@ with closed-loop velocity holding.</div>
 <dd>
 <div class="block">Hardware interfaces driven with the same control request as the leader; may be empty.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#fps()" class="member-name-link">fps()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-fps"><code>fps</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagEstimate.html#from(org.cyborgcats.jni.AprilTagEstimatorJNI.AprilTagEstimate,double)" class="member-name-link">from(AprilTagEstimatorJNI.AprilTagEstimate, double)</a> - Static method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagEstimate.html" title="class in org.cyborgcats.vision">AprilTagEstimate</a></dt>
 <dd>
 <div class="block">Converts the raw JNI estimate into this higher-level record.</div>
@@ -983,6 +1113,10 @@ the field layout and unpacking its flat corner array into <code>Point</code>s.</
 <dd>
 <div class="block">Returns the current action.</div>
 </dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#getActiveMode()" class="member-name-link">getActiveMode()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getActiveMode()" class="member-name-link">getActiveMode()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/ssm/Scheduler.html#getActiveStates()" class="member-name-link">getActiveStates()</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/Scheduler.html" title="class in org.cyborgcats.ssm">Scheduler</a></dt>
 <dd>
 <div class="block">Returns an unmodifiable view of all currently active states.</div>
@@ -991,11 +1125,17 @@ the field layout and unpacking its flat corner array into <code>Point</code>s.</
 <dd>
 <div class="block">Returns the currently configured alliance type.</div>
 </dd>
+<dt><a href="org/cyborgcats/component/VisionCamera.html#getAllUnreadEstimates()" class="member-name-link">getAllUnreadEstimates()</a> - Method in class org.cyborgcats.component.<a href="org/cyborgcats/component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getAllUnreadFrames()" class="member-name-link">getAllUnreadFrames()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIO.html#getAllUnreadVisionEstimates()" class="member-name-link">getAllUnreadVisionEstimates()</a> - Method in interface org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOAtlas.html#getAllUnreadVisionEstimates()" class="member-name-link">getAllUnreadVisionEstimates()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision">VisionCameraIOAtlas</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOSim.html#getAllUnreadVisionEstimates()" class="member-name-link">getAllUnreadVisionEstimates()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#getAllUnreadVisionEstimates()" class="member-name-link">getAllUnreadVisionEstimates()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagField.html#getAprilTag(int)" class="member-name-link">getAprilTag(int)</a> - Method in class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagField.html" title="class in org.cyborgcats.vision">AprilTagField</a></dt>
 <dd>&nbsp;</dd>
@@ -1011,10 +1151,26 @@ the field layout and unpacking its flat corner array into <code>Point</code>s.</
 <dd>
 <div class="block">Returns the shared button-polling loop collection.</div>
 </dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#getCalibrationResult()" class="member-name-link">getCalibrationResult()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getCalibrationResult()" class="member-name-link">getCalibrationResult()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#getCalibrationViewCount()" class="member-name-link">getCalibrationViewCount()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getCalibrationViewCount()" class="member-name-link">getCalibrationViewCount()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getCharucoBoardConfig()" class="member-name-link">getCharucoBoardConfig()</a> - Static method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/ssm/State.html#getCleanup()" class="member-name-link">getCleanup()</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/State.html" title="class in org.cyborgcats.ssm">State</a></dt>
 <dd>
 <div class="block">Returns the optional cleanup state scheduled when this state is interrupted.</div>
 </dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#getConfig()" class="member-name-link">getConfig()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/NapaDetectorJNI.html#getConfig()" class="member-name-link">getConfig()</a> - Static method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/NapaDetectorJNI.html" title="class in org.cyborgcats.jni">NapaDetectorJNI</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getConfig()" class="member-name-link">getConfig()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/component/Flywheel.html#getControlType(double,double)" class="member-name-link">getControlType(double, double)</a> - Method in class org.cyborgcats.component.<a href="org/cyborgcats/component/Flywheel.html" title="class in org.cyborgcats.component">Flywheel</a></dt>
 <dd>
 <div class="block">Chooses the control strategy for the current loop.</div>
@@ -1118,6 +1274,8 @@ effect.</div>
 <dd>
 <div class="block">Returns a supplier that evaluates this component's world-space <code>Pose3d</code>.</div>
 </dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#getProcessFps()" class="member-name-link">getProcessFps()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/ssm/State.html#getRequirements()" class="member-name-link">getRequirements()</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/State.html" title="class in org.cyborgcats.ssm">State</a></dt>
 <dd>
 <div class="block">Returns the list of subsystems required by this state.</div>
@@ -1194,6 +1352,8 @@ pose with the turret's mounting offset.</div>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOAtlas.html#getVisionResults()" class="member-name-link">getVisionResults()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision">VisionCameraIOAtlas</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOSim.html#getVisionResults()" class="member-name-link">getVisionResults()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#getVisionResults()" class="member-name-link">getVisionResults()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagField.html#getWidthMeters()" class="member-name-link">getWidthMeters()</a> - Method in class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagField.html" title="class in org.cyborgcats.vision">AprilTagField</a></dt>
 <dd>&nbsp;</dd>
@@ -1294,6 +1454,10 @@ pose with the turret's mounting offset.</div>
 <dd>
 <div class="block">Returns a hash code value for this object.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagFrame.html" title="class in org.cyborgcats.vision">AprilTagFrame</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagTarget.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagTarget.html" title="class in org.cyborgcats.vision">AprilTagTarget</a></dt>
 <dd>
 <div class="block">Returns a hash code value for this object.</div>
@@ -1306,6 +1470,10 @@ pose with the turret's mounting offset.</div>
 <dd>
 <div class="block">Returns a hash code value for this object.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/CameraMatrix.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraMatrix.html" title="class in org.cyborgcats.vision">CameraMatrix</a></dt>
 <dd>
 <div class="block">Returns a hash code value for this object.</div>
@@ -1314,7 +1482,19 @@ pose with the turret's mounting offset.</div>
 <dd>
 <div class="block">Returns a hash code value for this object.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/DistortionCoefficients.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/DistortionCoefficients.html" title="class in org.cyborgcats.vision">DistortionCoefficients</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
 <dd>
 <div class="block">Returns a hash code value for this object.</div>
 </dd>
@@ -1334,6 +1514,14 @@ pose with the turret's mounting offset.</div>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraResolution.html#param-height"><code>height</code></a> record component.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#height()" class="member-name-link">height()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-height"><code>height</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html#Hz50" class="member-name-link">Hz50</a> - Enum constant in enum class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html" title="enum class in org.cyborgcats.vision">UsbCameraConfig.PowerLine</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html#Hz60" class="member-name-link">Hz60</a> - Enum constant in enum class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html" title="enum class in org.cyborgcats.vision">UsbCameraConfig.PowerLine</a></dt>
+<dd>&nbsp;</dd>
 </dl>
 <h2 class="title" id="I:I">I</h2>
 <dl class="index">
@@ -1424,6 +1612,8 @@ follower constructor) untouched.</div>
 <div class="block">Shared shape for hardware configs that can build either a real or a simulated IO
 implementation, selected by <code>RobotBase.isReal()</code>.</div>
 </dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#isConnected()" class="member-name-link">isConnected()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/util/InterpolationTreeLookupTable.html#isEmpty()" class="member-name-link">isEmpty()</a> - Method in class org.cyborgcats.util.<a href="org/cyborgcats/util/InterpolationTreeLookupTable.html" title="class in org.cyborgcats.util">InterpolationTreeLookupTable</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/ssm/State.html#isFinished" class="member-name-link">isFinished</a> - Variable in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/State.html" title="class in org.cyborgcats.ssm">State</a></dt>
@@ -1541,9 +1731,17 @@ iteration.</div>
 </dl>
 <h2 class="title" id="I:M">M</h2>
 <dl class="index">
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#markerLength()" class="member-name-link">markerLength()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CharucoBoardConfig.html#param-markerLength"><code>markerLength</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/util/Range.html#max()" class="member-name-link">max()</a> - Method in record class org.cyborgcats.util.<a href="org/cyborgcats/util/Range.html" title="class in org.cyborgcats.util">Range</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/util/Range.html#param-max"><code>max</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#maxHamming()" class="member-name-link">maxHamming()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/NapaDetectorConfig.html#param-maxHamming"><code>maxHamming</code></a> record component.</div>
 </dd>
 <dt><a href="org/cyborgcats/field/Bounds.html#maxX()" class="member-name-link">maxX()</a> - Method in record class org.cyborgcats.field.<a href="org/cyborgcats/field/Bounds.html" title="class in org.cyborgcats.field">Bounds</a></dt>
 <dd>
@@ -1562,6 +1760,22 @@ iteration.</div>
 <dt><a href="org/cyborgcats/util/Range.html#min()" class="member-name-link">min()</a> - Method in record class org.cyborgcats.util.<a href="org/cyborgcats/util/Range.html" title="class in org.cyborgcats.util">Range</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/util/Range.html#param-min"><code>min</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#minBorderCells()" class="member-name-link">minBorderCells()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/NapaDetectorConfig.html#param-minBorderCells"><code>minBorderCells</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#minContrast()" class="member-name-link">minContrast()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/NapaDetectorConfig.html#param-minContrast"><code>minContrast</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#minCornersPerView()" class="member-name-link">minCornersPerView()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CharucoBoardConfig.html#param-minCornersPerView"><code>minCornersPerView</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#minTagPx()" class="member-name-link">minTagPx()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/NapaDetectorConfig.html#param-minTagPx"><code>minTagPx</code></a> record component.</div>
 </dd>
 <dt><a href="org/cyborgcats/field/Bounds.html#minX()" class="member-name-link">minX()</a> - Method in record class org.cyborgcats.field.<a href="org/cyborgcats/field/Bounds.html" title="class in org.cyborgcats.field">Bounds</a></dt>
 <dd>
@@ -1664,6 +1878,24 @@ vendor level, instead of taking its own setpoints.</div>
 </dd>
 <dt><a href="org/cyborgcats/util/Tunable.html#name" class="member-name-link">name</a> - Variable in class org.cyborgcats.util.<a href="org/cyborgcats/util/Tunable.html" title="class in org.cyborgcats.util">Tunable</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#NapaAprilTag" class="member-name-link">NapaAprilTag</a> - Enum constant in enum class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a></dt>
+<dd>
+<div class="block">Detect AprilTags and queue them for the robot (native default).</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html" class="type-name-link" title="class in org.cyborgcats.vision">NapaDetectorConfig</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
+<dd>
+<div class="block">Tuning for the native NAPA AprilTag detector, applied with
+<a href="org/cyborgcats/jni/NapaDetectorJNI.html#setConfig(org.cyborgcats.vision.NapaDetectorConfig)"><code>NapaDetectorJNI.setConfig(NapaDetectorConfig)</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#%3Cinit%3E(float,int,int,int,int,int)" class="member-name-link">NapaDetectorConfig(float, int, int, int, int, int)</a> - Constructor for record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>NapaDetectorConfig</code> record class.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/NapaDetectorJNI.html" class="type-name-link" title="class in org.cyborgcats.jni">NapaDetectorJNI</a> - Class in <a href="org/cyborgcats/jni/package-summary.html">org.cyborgcats.jni</a></dt>
+<dd>
+<div class="block">JNI binding for the native NAPA AprilTag detector (<code>NapaDetector</code> in the <code>vision</code>
+library).</div>
+</dd>
 <dt><a href="org/cyborgcats/component/PositionComponent.html#nearPosition(double)" class="member-name-link">nearPosition(double)</a> - Method in class org.cyborgcats.component.<a href="org/cyborgcats/component/PositionComponent.html" title="class in org.cyborgcats.component">PositionComponent</a></dt>
 <dd>
 <div class="block">Returns <code>true</code> when the motor has been within threshold of the given position for the
@@ -1819,6 +2051,10 @@ entry nested beneath <code>name</code>.</div>
 <code>Tunable&lt;Double&gt;</code> values (x/y/z), each published under its own NetworkTables
 entry nested beneath <code>name</code>.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#ok()" class="member-name-link">ok()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraCalibrationResult.html#param-ok"><code>ok</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/ssm/State.html#onCleanup" class="member-name-link">onCleanup</a> - Variable in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/State.html" title="class in org.cyborgcats.ssm">State</a></dt>
 <dd>
 <div class="block">State scheduled when this one is interrupted, if any.</div>
@@ -1962,6 +2198,10 @@ the combined proportional, integral, and derivative output.</div>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/AprilTagTarget.html#param-pitch"><code>pitch</code></a> record component.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#pixelFormat()" class="member-name-link">pixelFormat()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-pixelFormat"><code>pixelFormat</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagDetection.html#pointsPerTag" class="member-name-link">pointsPerTag</a> - Static variable in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagDetection.html" title="class in org.cyborgcats.vision">AprilTagDetection</a></dt>
 <dd>
 <div class="block">Number of corner points per tag detection.</div>
@@ -2018,6 +2258,14 @@ the combined proportional, integral, and derivative output.</div>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/energy/EnergyTracker.Energy.html#param-power"><code>power</code></a> record component.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#powerLine()" class="member-name-link">powerLine()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-powerLine"><code>powerLine</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIO.VisionCameraInputs.html#processedFps" class="member-name-link">processedFps</a> - Variable in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIO.VisionCameraInputs.html" title="class in org.cyborgcats.io.vision">VisionCameraIO.VisionCameraInputs</a></dt>
+<dd>
+<div class="block">Frames per second that made it through detection, over the last second.</div>
+</dd>
 <dt><a href="org/cyborgcats/subsystem/VisionSubsystem.html#processMultiTagMesurment(org.cyborgcats.vision.VisionMeasurment)" class="member-name-link">processMultiTagMesurment(VisionMeasurment)</a> - Method in class org.cyborgcats.subsystem.<a href="org/cyborgcats/subsystem/VisionSubsystem.html" title="class in org.cyborgcats.subsystem">VisionSubsystem</a></dt>
 <dd>
 <div class="block">Called for each measurement that came from multiple AprilTags.</div>
@@ -2063,6 +2311,18 @@ singleton registry instance on first use if necessary.</div>
 <dd>
 <div class="block">Mean reprojection error of the pose solve (pixels).</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#reprojectionError()" class="member-name-link">reprojectionError()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraCalibrationResult.html#param-reprojectionError"><code>reprojectionError</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#requestMode(org.cyborgcats.jni.UsbCameraJNI.CameraMode)" class="member-name-link">requestMode(UsbCameraJNI.CameraMode)</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>
+<div class="block">Requests a native processing mode; see <a href="org/cyborgcats/jni/UsbCameraJNI.html#requestMode(org.cyborgcats.jni.UsbCameraJNI.CameraMode)"><code>UsbCameraJNI.requestMode(UsbCameraJNI.CameraMode)</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#requestMode(org.cyborgcats.jni.UsbCameraJNI.CameraMode)" class="member-name-link">requestMode(UsbCameraJNI.CameraMode)</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>
+<div class="block">Requests a processing mode.</div>
+</dd>
 <dt><a href="org/cyborgcats/component/Gyro.html#reset()" class="member-name-link">reset()</a> - Method in class org.cyborgcats.component.<a href="org/cyborgcats/component/Gyro.html" title="class in org.cyborgcats.component">Gyro</a></dt>
 <dd>
 <div class="block">Resets the gyro heading to zero.</div>
@@ -2092,6 +2352,20 @@ singleton registry instance on first use if necessary.</div>
 <dt><a href="org/cyborgcats/io/sensor/gyro/GyroIOPigeon2.html#reset(org.wpilib.units.measure.Angle)" class="member-name-link">reset(Angle)</a> - Method in class org.cyborgcats.io.sensor.gyro.<a href="org/cyborgcats/io/sensor/gyro/GyroIOPigeon2.html" title="class in org.cyborgcats.io.sensor.gyro">GyroIOPigeon2</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/sensor/gyro/GyroIOSim.html#reset(org.wpilib.units.measure.Angle)" class="member-name-link">reset(Angle)</a> - Method in class org.cyborgcats.io.sensor.gyro.<a href="org/cyborgcats/io/sensor/gyro/GyroIOSim.html" title="class in org.cyborgcats.io.sensor.gyro">GyroIOSim</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#resetCalibration()" class="member-name-link">resetCalibration()</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>
+<div class="block">Drops every collected calibration view; see <a href="org/cyborgcats/jni/UsbCameraJNI.html#resetCalibration()"><code>UsbCameraJNI.resetCalibration()</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#resetCalibration()" class="member-name-link">resetCalibration()</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>
+<div class="block">Drops every collected calibration view.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#resolution()" class="member-name-link">resolution()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraCalibrationResult.html#param-resolution"><code>resolution</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#resolution()" class="member-name-link">resolution()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/ssm/StateXboxController.html#rightBumper()" class="member-name-link">rightBumper()</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/StateXboxController.html" title="class in org.cyborgcats.ssm">StateXboxController</a></dt>
 <dd>&nbsp;</dd>
@@ -2156,6 +2430,22 @@ runs every registered button-polling callback.</div>
 <dd>
 <div class="block">Singleton scheduler for the state-machine system (SSM) that manages the lifecycle of active
 <a href="org/cyborgcats/ssm/State.html" title="class in org.cyborgcats.ssm"><code>State</code></a> objects and drives the button-polling loop each robot cycle.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#setCharucoBoardConfig(org.cyborgcats.vision.CharucoBoardConfig)" class="member-name-link">setCharucoBoardConfig(CharucoBoardConfig)</a> - Static method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>
+<div class="block">Replaces the ChArUco board used by every camera's calibration mode (it is one native global).</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/NapaDetectorJNI.html#setConfig(org.cyborgcats.vision.NapaDetectorConfig)" class="member-name-link">setConfig(NapaDetectorConfig)</a> - Static method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/NapaDetectorJNI.html" title="class in org.cyborgcats.jni">NapaDetectorJNI</a></dt>
+<dd>
+<div class="block">Replaces the detector config used by every NAPA camera (it is one native global).</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#setConfig(org.cyborgcats.vision.UsbCameraConfig)" class="member-name-link">setConfig(UsbCameraConfig)</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>
+<div class="block">Replaces the camera's capture settings; see <a href="org/cyborgcats/jni/UsbCameraJNI.html#setConfig(org.cyborgcats.vision.UsbCameraConfig)"><code>UsbCameraJNI.setConfig(UsbCameraConfig)</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#setConfig(org.cyborgcats.vision.UsbCameraConfig)" class="member-name-link">setConfig(UsbCameraConfig)</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>
+<div class="block">Replaces the camera's capture settings.</div>
 </dd>
 <dt><a href="org/cyborgcats/io/motor/MotorIOTalonFX.html#setControl(com.ctre.phoenix6.controls.ControlRequest)" class="member-name-link">setControl(ControlRequest)</a> - Method in class org.cyborgcats.io.motor.<a href="org/cyborgcats/io/motor/MotorIOTalonFX.html" title="class in org.cyborgcats.io.motor">MotorIOTalonFX</a></dt>
 <dd>
@@ -2231,6 +2521,10 @@ provides factory methods for each mode.</div>
 <div class="block">Sets the current value and republishes it to NetworkTables so other clients
 (e.g.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#sharpeningX100()" class="member-name-link">sharpeningX100()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/NapaDetectorConfig.html#param-sharpeningX100"><code>sharpeningX100</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/field/AllianceUtil.html#shouldFlip()" class="member-name-link">shouldFlip()</a> - Static method in class org.cyborgcats.field.<a href="org/cyborgcats/field/AllianceUtil.html" title="class in org.cyborgcats.field">AllianceUtil</a></dt>
 <dd>
 <div class="block">Returns <code>true</code> when coordinates should be mirrored for the red alliance.</div>
@@ -2273,6 +2567,18 @@ SQPNP for multiple).</div>
 <dt><a href="org/cyborgcats/jni/AprilTagEstimatorJNI.html#solveTrig(int%5B%5D,float%5B%5D,int,org.wpilib.math.geometry.Transform3d,double)" class="member-name-link">solveTrig(int[], float[], int, Transform3d, double)</a> - Method in class org.cyborgcats.jni.<a href="org/cyborgcats/jni/AprilTagEstimatorJNI.html" title="class in org.cyborgcats.jni">AprilTagEstimatorJNI</a></dt>
 <dd>
 <div class="block">Solves a pose estimate trigonometrically from a known gyro heading and camera mount.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#squareLength()" class="member-name-link">squareLength()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CharucoBoardConfig.html#param-squareLength"><code>squareLength</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#squaresX()" class="member-name-link">squaresX()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CharucoBoardConfig.html#param-squaresX"><code>squaresX</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#squaresY()" class="member-name-link">squaresY()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CharucoBoardConfig.html#param-squaresY"><code>squaresY</code></a> record component.</div>
 </dd>
 <dt><a href="org/cyborgcats/ssm/Telemetry.html#start()" class="member-name-link">start()</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/Telemetry.html" title="class in org.cyborgcats.ssm">Telemetry</a></dt>
 <dd>
@@ -2440,6 +2746,10 @@ used to define step bodies that can be suspended.</div>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/AprilTagEstimate.html#param-timestamp"><code>timestamp</code></a> record component.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html#timestamp()" class="member-name-link">timestamp()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagFrame.html" title="class in org.cyborgcats.vision">AprilTagFrame</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/AprilTagFrame.html#param-timestamp"><code>timestamp</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AtlasVisionTargets.html#timestamp()" class="member-name-link">timestamp()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AtlasVisionTargets.html" title="class in org.cyborgcats.vision">AtlasVisionTargets</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/AtlasVisionTargets.html#param-timestamp"><code>timestamp</code></a> record component.</div>
@@ -2513,6 +2823,10 @@ owning subsystem and interruptible by default.</div>
 <dd>
 <div class="block">Returns a string representation of this record class.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/AprilTagFrame.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagFrame.html" title="class in org.cyborgcats.vision">AprilTagFrame</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/AprilTagTarget.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/AprilTagTarget.html" title="class in org.cyborgcats.vision">AprilTagTarget</a></dt>
 <dd>
 <div class="block">Returns a string representation of this record class.</div>
@@ -2525,6 +2839,10 @@ owning subsystem and interruptible by default.</div>
 <dd>
 <div class="block">Returns a string representation of this record class.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/CameraMatrix.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraMatrix.html" title="class in org.cyborgcats.vision">CameraMatrix</a></dt>
 <dd>
 <div class="block">Returns a string representation of this record class.</div>
@@ -2533,7 +2851,19 @@ owning subsystem and interruptible by default.</div>
 <dd>
 <div class="block">Returns a string representation of this record class.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/CharucoBoardConfig.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CharucoBoardConfig.html" title="class in org.cyborgcats.vision">CharucoBoardConfig</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/DistortionCoefficients.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/DistortionCoefficients.html" title="class in org.cyborgcats.vision">DistortionCoefficients</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/NapaDetectorConfig.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/NapaDetectorConfig.html" title="class in org.cyborgcats.vision">NapaDetectorConfig</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#toString()" class="member-name-link">toString()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
 <dd>
 <div class="block">Returns a string representation of this record class.</div>
 </dd>
@@ -2657,6 +2987,45 @@ AdvantageKit under that motor's <a href="org/cyborgcats/io/motor/MotorIO.html#ge
 <dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOSim.html#updateInputs(org.cyborgcats.io.vision.VisionCameraIO.VisionCameraInputs)" class="member-name-link">updateInputs(VisionCameraIO.VisionCameraInputs)</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#updateInputs(org.cyborgcats.io.vision.VisionCameraIO.VisionCameraInputs)" class="member-name-link">updateInputs(VisionCameraIO.VisionCameraInputs)</a> - Method in class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html" class="type-name-link" title="class in org.cyborgcats.vision">UsbCameraConfig</a> - Record Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
+<dd>
+<div class="block">Capture settings for a native USB camera, applied with
+<a href="org/cyborgcats/jni/UsbCameraJNI.html#setConfig(org.cyborgcats.vision.UsbCameraConfig)"><code>UsbCameraJNI.setConfig(UsbCameraConfig)</code></a>.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#%3Cinit%3E(int,int,int,org.wpilib.util.PixelFormat,int,int,boolean,int,boolean,org.cyborgcats.vision.UsbCameraConfig.PowerLine)" class="member-name-link">UsbCameraConfig(int, int, int, PixelFormat, int, int, boolean, int, boolean, UsbCameraConfig.PowerLine)</a> - Constructor for record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>UsbCameraConfig</code> record class.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html" class="type-name-link" title="enum class in org.cyborgcats.vision">UsbCameraConfig.PowerLine</a> - Enum Class in <a href="org/cyborgcats/vision/package-summary.html">org.cyborgcats.vision</a></dt>
+<dd>
+<div class="block">Anti-flicker mains frequency.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html" class="type-name-link" title="class in org.cyborgcats.jni">UsbCameraJNI</a> - Class in <a href="org/cyborgcats/jni/package-summary.html">org.cyborgcats.jni</a></dt>
+<dd>
+<div class="block">Java handle to a native <code>UsbCamera</code> in the <code>vision</code> library: a USB camera captured
+with cscore in grayscale, with the NAPA AprilTag detector run on every frame on its own native
+thread.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.html#%3Cinit%3E(java.lang.String,java.lang.String,org.cyborgcats.vision.UsbCameraConfig)" class="member-name-link">UsbCameraJNI(String, String, UsbCameraConfig)</a> - Constructor for class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni">UsbCameraJNI</a></dt>
+<dd>
+<div class="block">Opens a USB camera and starts capturing and detecting on a native thread.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html" class="type-name-link" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a> - Enum Class in <a href="org/cyborgcats/jni/package-summary.html">org.cyborgcats.jni</a></dt>
+<dd>
+<div class="block">Native processing mode.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraManagerJNI.html" class="type-name-link" title="class in org.cyborgcats.jni">UsbCameraManagerJNI</a> - Class in <a href="org/cyborgcats/jni/package-summary.html">org.cyborgcats.jni</a></dt>
+<dd>
+<div class="block">Java handle to a native <code>UsbCameraManager</code> in the <code>vision</code> library: owns a set of
+native USB cameras, keyed by device path, and with hot swap enabled discovers newly plugged
+cameras on its own native thread (checked once per second).</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraManagerJNI.html#%3Cinit%3E(boolean,java.lang.String,org.cyborgcats.vision.UsbCameraConfig)" class="member-name-link">UsbCameraManagerJNI(boolean, String, UsbCameraConfig)</a> - Constructor for class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraManagerJNI.html" title="class in org.cyborgcats.jni">UsbCameraManagerJNI</a></dt>
+<dd>
+<div class="block">Creates the manager.</div>
+</dd>
 </dl>
 <h2 class="title" id="I:V">V</h2>
 <dl class="index">
@@ -2676,6 +3045,14 @@ AdvantageKit under that motor's <a href="org/cyborgcats/io/motor/MotorIO.html#ge
 <dd>
 <div class="block">Returns the enum constant of this class with the specified name.</div>
 </dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#valueOf(java.lang.String)" class="member-name-link">valueOf(String)</a> - Static method in enum class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this class with the specified name.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html#valueOf(java.lang.String)" class="member-name-link">valueOf(String)</a> - Static method in enum class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html" title="enum class in org.cyborgcats.vision">UsbCameraConfig.PowerLine</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this class with the specified name.</div>
+</dd>
 <dt><a href="org/cyborgcats/component/Flywheel.ControlType.html#values()" class="member-name-link">values()</a> - Static method in enum class org.cyborgcats.component.<a href="org/cyborgcats/component/Flywheel.ControlType.html" title="enum class in org.cyborgcats.component">Flywheel.ControlType</a></dt>
 <dd>
 <div class="block">Returns an array containing the constants of this enum class, in
@@ -2687,6 +3064,16 @@ the order they are declared.</div>
 the order they are declared.</div>
 </dd>
 <dt><a href="org/cyborgcats/field/AllianceSelector.AllianceType.html#values()" class="member-name-link">values()</a> - Static method in enum class org.cyborgcats.field.<a href="org/cyborgcats/field/AllianceSelector.AllianceType.html" title="enum class in org.cyborgcats.field">AllianceSelector.AllianceType</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum class, in
+the order they are declared.</div>
+</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#values()" class="member-name-link">values()</a> - Static method in enum class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum class, in
+the order they are declared.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html#values()" class="member-name-link">values()</a> - Static method in enum class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.PowerLine.html" title="enum class in org.cyborgcats.vision">UsbCameraConfig.PowerLine</a></dt>
 <dd>
 <div class="block">Returns an array containing the constants of this enum class, in
 the order they are declared.</div>
@@ -2725,6 +3112,14 @@ the order they are declared.</div>
 </dd>
 <dt><a href="org/cyborgcats/ssm/StateXboxController.html#view()" class="member-name-link">view()</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/StateXboxController.html" title="class in org.cyborgcats.ssm">StateXboxController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html#View" class="member-name-link">View</a> - Enum constant in enum class org.cyborgcats.jni.<a href="org/cyborgcats/jni/UsbCameraJNI.CameraMode.html" title="enum class in org.cyborgcats.jni">UsbCameraJNI.CameraMode</a></dt>
+<dd>
+<div class="block">Stream only, no detection.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/CameraCalibrationResult.html#viewCount()" class="member-name-link">viewCount()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraCalibrationResult.html" title="class in org.cyborgcats.vision">CameraCalibrationResult</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraCalibrationResult.html#param-viewCount"><code>viewCount</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/component/Turret.TargetSolution.html#virtualTarget()" class="member-name-link">virtualTarget()</a> - Method in record class org.cyborgcats.component.<a href="org/cyborgcats/component/Turret.TargetSolution.html" title="class in org.cyborgcats.component">Turret.TargetSolution</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/component/Turret.TargetSolution.html#param-virtualTarget"><code>virtualTarget</code></a> record component.</div>
@@ -2780,6 +3175,15 @@ and pose estimates.</div>
 <div class="block">Shared shape for vision camera configs that can build either a real or simulated
 <a href="org/cyborgcats/io/vision/VisionCameraIO.html" title="interface in org.cyborgcats.io.vision"><code>VisionCameraIO</code></a> implementation.</div>
 </dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIONapaSim.html" class="type-name-link" title="class in org.cyborgcats.io.vision">VisionCameraIONapaSim</a> - Class in <a href="org/cyborgcats/io/vision/package-summary.html">org.cyborgcats.io.vision</a></dt>
+<dd>
+<div class="block">Simulated camera that runs the native NAPA detector (<a href="org/cyborgcats/jni/NapaDetectorJNI.html" title="class in org.cyborgcats.jni"><code>NapaDetectorJNI</code></a>) on the grayscale
+frame PhotonVision renders from the simulated field.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIONapaSim.html#%3Cinit%3E(java.lang.String,org.cyborgcats.vision.CameraMatrix,org.cyborgcats.vision.DistortionCoefficients,org.cyborgcats.vision.CameraResolution,org.cyborgcats.vision.VisionStdDevs,org.cyborgcats.vision.VisionStdDevs,java.util.function.Supplier,java.util.function.Supplier,double)" class="member-name-link">VisionCameraIONapaSim(String, CameraMatrix, DistortionCoefficients, CameraResolution, VisionStdDevs, VisionStdDevs, Supplier, Supplier, double)</a> - Constructor for class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIONapaSim</a></dt>
+<dd>
+<div class="block">Same parameters as <a href="org/cyborgcats/io/vision/VisionCameraIOSim.html#%3Cinit%3E(java.lang.String,org.cyborgcats.vision.CameraMatrix,org.cyborgcats.vision.DistortionCoefficients,org.cyborgcats.vision.CameraResolution,org.cyborgcats.vision.VisionStdDevs,org.cyborgcats.vision.VisionStdDevs,java.util.function.Supplier,java.util.function.Supplier,double)"><code>VisionCameraIOSim(String, CameraMatrix, DistortionCoefficients, CameraResolution, VisionStdDevs, VisionStdDevs, Supplier, Supplier, double)</code></a>.</div>
+</dd>
 <dt><a href="org/cyborgcats/io/vision/VisionCameraIOSim.html" class="type-name-link" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a> - Class in <a href="org/cyborgcats/io/vision/package-summary.html">org.cyborgcats.io.vision</a></dt>
 <dd>
 <div class="block">Vision camera IO implementation using PhotonVision simulation.</div>
@@ -2789,6 +3193,18 @@ and pose estimates.</div>
 <div class="block">Constructs a VisionCameraIOSim, setting up a PhotonVision simulation camera with the
 provided intrinsics and attaching it to the shared <code>VisionSystemSim</code>.</div>
 </dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" class="type-name-link" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a> - Class in <a href="org/cyborgcats/io/vision/package-summary.html">org.cyborgcats.io.vision</a></dt>
+<dd>
+<div class="block">Vision camera IO for a USB camera plugged straight into the robot controller.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html#%3Cinit%3E(java.lang.String,java.lang.String,org.cyborgcats.vision.CameraMatrix,org.cyborgcats.vision.DistortionCoefficients,org.cyborgcats.vision.UsbCameraConfig,org.cyborgcats.vision.VisionStdDevs,org.cyborgcats.vision.VisionStdDevs,java.util.function.Supplier,double)" class="member-name-link">VisionCameraIOUsb(String, String, CameraMatrix, DistortionCoefficients, UsbCameraConfig, VisionStdDevs, VisionStdDevs, Supplier, double)</a> - Constructor for class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html" class="type-name-link" title="class in org.cyborgcats.io.vision">VisionCameraIOUsbConfiguration</a> - Class in <a href="org/cyborgcats/io/vision/package-summary.html">org.cyborgcats.io.vision</a></dt>
+<dd>
+<div class="block"><a href="org/cyborgcats/io/vision/VisionCameraIOConfiguration.html" title="interface in org.cyborgcats.io.vision"><code>VisionCameraIOConfiguration</code></a> for a USB camera on the robot controller.</div>
+</dd>
+<dt><a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html#%3Cinit%3E(java.lang.String,java.lang.String,org.cyborgcats.vision.CameraMatrix,org.cyborgcats.vision.DistortionCoefficients,org.cyborgcats.vision.UsbCameraConfig,org.cyborgcats.vision.VisionStdDevs,org.cyborgcats.vision.VisionStdDevs,java.util.function.Supplier,java.util.function.Supplier,double)" class="member-name-link">VisionCameraIOUsbConfiguration(String, String, CameraMatrix, DistortionCoefficients, UsbCameraConfig, VisionStdDevs, VisionStdDevs, Supplier, Supplier, double)</a> - Constructor for class org.cyborgcats.io.vision.<a href="org/cyborgcats/io/vision/VisionCameraIOUsbConfiguration.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsbConfiguration</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/cyborgcats/vision/VisionMeasurment.html#visionMeasurementStdDevs()" class="member-name-link">visionMeasurementStdDevs()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/VisionMeasurment.html" title="class in org.cyborgcats.vision">VisionMeasurment</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/VisionMeasurment.html#param-visionMeasurementStdDevs"><code>visionMeasurementStdDevs</code></a> record component.</div>
@@ -2851,9 +3267,21 @@ becomes false.</div>
 <div class="block">Schedules the given action's state while the condition is true and ends it when the
 condition becomes false.</div>
 </dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#whiteBalanceAuto()" class="member-name-link">whiteBalanceAuto()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-whiteBalanceAuto"><code>whiteBalanceAuto</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#whiteBalanceRawK()" class="member-name-link">whiteBalanceRawK()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-whiteBalanceRawK"><code>whiteBalanceRawK</code></a> record component.</div>
+</dd>
 <dt><a href="org/cyborgcats/vision/CameraResolution.html#width()" class="member-name-link">width()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/CameraResolution.html" title="class in org.cyborgcats.vision">CameraResolution</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./org/cyborgcats/vision/CameraResolution.html#param-width"><code>width</code></a> record component.</div>
+</dd>
+<dt><a href="org/cyborgcats/vision/UsbCameraConfig.html#width()" class="member-name-link">width()</a> - Method in record class org.cyborgcats.vision.<a href="org/cyborgcats/vision/UsbCameraConfig.html" title="class in org.cyborgcats.vision">UsbCameraConfig</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./org/cyborgcats/vision/UsbCameraConfig.html#param-width"><code>width</code></a> record component.</div>
 </dd>
 <dt><a href="org/cyborgcats/ssm/State.html#withCleanup(org.cyborgcats.ssm.State)" class="member-name-link">withCleanup(State)</a> - Method in class org.cyborgcats.ssm.<a href="org/cyborgcats/ssm/State.html" title="class in org.cyborgcats.ssm">State</a></dt>
 <dd>
