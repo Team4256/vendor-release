@@ -57,7 +57,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
-<li><a href="#%3Cinit%3E(java.lang.String,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration)" tabindex="0">Encoder(String, EncoderIOConfiguration)</a></li>
+<li><a href="#%3Cinit%3E(java.lang.String,java.util.function.DoubleSupplier,org.cyborgcats.io.encoder.EncoderIO)" tabindex="0">Encoder(String, DoubleSupplier, EncoderIO)</a></li>
 </ol>
 </li>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
@@ -100,8 +100,9 @@ implements <a href="Component.html" title="interface in org.cyborgcats.component
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.lang.String,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration)" class="member-name-link">Encoder</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;conf)</code></div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.lang.String,java.util.function.DoubleSupplier,org.cyborgcats.io.encoder.EncoderIO)" class="member-name-link">Encoder</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+ <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/DoubleSupplier.html" title="class or interface in java.util.function" class="external-link">DoubleSupplier</a>&nbsp;rotations,
+ <a href="../io/encoder/EncoderIO.html" title="interface in org.cyborgcats.io.encoder">EncoderIO</a>&nbsp;io)</code></div>
 <div class="col-last even-row-color">
 <div class="block">Constructs an Encoder component.</div>
 </div>
@@ -119,7 +120,7 @@ implements <a href="Component.html" title="interface in org.cyborgcats.component
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../io/sensor/encoder/EncoderIO.EncoderInputs.html" title="class in org.cyborgcats.io.sensor.encoder">EncoderIO.EncoderInputs</a></code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../io/encoder/EncoderIO.EncoderInputs.html" title="class in org.cyborgcats.io.encoder">EncoderIO.EncoderInputs</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getInputs()" class="member-name-link">getInputs</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Refreshes and returns this encoder's inputs, logging them as a side effect.</div>
@@ -152,16 +153,22 @@ implements <a href="Component.html" title="interface in org.cyborgcats.component
 <h2>Constructor Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="&lt;init&gt;(java.lang.String,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration)">
+<section class="detail" id="&lt;init&gt;(java.lang.String,java.util.function.DoubleSupplier,org.cyborgcats.io.encoder.EncoderIO)">
 <h3>Encoder</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Encoder</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;conf)</span></div>
-<div class="block">Constructs an Encoder component.</div>
+ <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/DoubleSupplier.html" title="class or interface in java.util.function" class="external-link">DoubleSupplier</a>&nbsp;rotations,
+ <a href="../io/encoder/EncoderIO.html" title="interface in org.cyborgcats.io.encoder">EncoderIO</a>&nbsp;io)</span></div>
+<div class="block">Constructs an Encoder component.
+
+<p>On a real robot <code>io</code> is used as-is. In simulation it is replaced by an
+<a href="../io/encoder/EncoderIOSim.html" title="class in org.cyborgcats.io.encoder"><code>EncoderIOSim</code></a> driven by <code>rotations</code>, using <code>io</code>'s tooth count.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>name</code> - unique name used as the AdvantageKit logging key under "Sensors/"</dd>
-<dd><code>conf</code> - configuration used to build this encoder's hardware interface</dd>
+<dd><code>rotations</code> - simulated rotations of the mechanism this encoder measures; ignored on a real
+                 robot</dd>
+<dd><code>io</code> - hardware interface for this encoder</dd>
 </dl>
 </div>
 </section>
@@ -192,7 +199,7 @@ Inputs are logged under <code>"Sensors/&lt;name&gt;"</code>.</div>
 <section class="detail" id="getInputs()">
 <h3>getInputs</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../io/sensor/encoder/EncoderIO.EncoderInputs.html" title="class in org.cyborgcats.io.sensor.encoder">EncoderIO.EncoderInputs</a></span>&nbsp;<span class="element-name">getInputs</span>()</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../io/encoder/EncoderIO.EncoderInputs.html" title="class in org.cyborgcats.io.encoder">EncoderIO.EncoderInputs</a></span>&nbsp;<span class="element-name">getInputs</span>()</div>
 <div class="block">Refreshes and returns this encoder's inputs, logging them as a side effect.</div>
 <dl class="notes">
 <dt>Returns:</dt>

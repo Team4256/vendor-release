@@ -72,14 +72,8 @@ loadScripts(document, 'script');</script>
 <li><a href="#setStartAction(org.cyborgcats.subsystem.ActionSubsystem.Action)" tabindex="0">setStartAction(ActionSubsystem.Action)</a></li>
 <li><a href="#setEndAction(org.cyborgcats.subsystem.ActionSubsystem.Action)" tabindex="0">setEndAction(ActionSubsystem.Action)</a></li>
 <li><a href="#getEndAction()" tabindex="0">getEndAction()</a></li>
-<li><a href="#addComponents(org.cyborgcats.component.Component...)" tabindex="0">addComponents(Component...)</a></li>
 <li><a href="#action(java.lang.String,java.lang.Runnable)" tabindex="0">action(String, Runnable)</a></li>
-<li><a href="#motorComponent(java.lang.String,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" tabindex="0">motorComponent(String, MotorIOConfiguration, MotorIOConfiguration...)</a></li>
-<li><a href="#positionComponent(java.lang.String,double,double,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" tabindex="0">positionComponent(String, double, double, MotorIOConfiguration, MotorIOConfiguration...)</a></li>
-<li><a href="#velocityComponent(java.lang.String,double,double,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" tabindex="0">velocityComponent(String, double, double, MotorIOConfiguration, MotorIOConfiguration...)</a></li>
-<li><a href="#turret(java.lang.String,double,double,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration,org.cyborgcats.util.Range,double,int,double,org.cyborgcats.component.DriveState,org.wpilib.math.geometry.Transform3d,org.cyborgcats.io.motor.MotorIOConfiguration)" tabindex="0">turret(String, double, double, EncoderIOConfiguration, EncoderIOConfiguration, Range, double, int, double, DriveState, Transform3d, MotorIOConfiguration)</a></li>
-<li><a href="#flywheel(java.lang.String,double,double,double,org.cyborgcats.component.Setpoint.Mode,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" tabindex="0">flywheel(String, double, double, double, Setpoint.Mode, MotorIOConfiguration, MotorIOConfiguration...)</a></li>
-<li><a href="#encoder(java.lang.String,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration)" tabindex="0">encoder(String, EncoderIOConfiguration)</a></li>
+<li><a href="#register(T)" tabindex="0">register(T)</a></li>
 </ol>
 </li>
 </ol>
@@ -131,8 +125,7 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">ActionSubsystem</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates an ActionSubsystem with no mechanisms; register components via <a href="#addComponents(org.cyborgcats.component.Component...)"><code>addComponents(Component...)</code></a>
-or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div>
+<div class="block">Creates an ActionSubsystem with no mechanisms; add components with <a href="#register(T)"><code>register(T)</code></a>.</div>
 </div>
 </div>
 </section>
@@ -154,54 +147,25 @@ or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Creates an <a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem"><code>ActionSubsystem.Action</code></a> bound to this subsystem.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addComponents(org.cyborgcats.component.Component...)" class="member-name-link">addComponents</a><wbr>(<a href="../component/Component.html" title="interface in org.cyborgcats.component">Component</a>...&nbsp;components)</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#applyAction(org.cyborgcats.subsystem.ActionSubsystem.Action)" class="member-name-link">applyAction</a><wbr>(<a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a>&nbsp;action)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Registers one or more already-constructed components so they're updated by <a href="#periodic()"><code>periodic()</code></a>.</div>
-</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#applyAction(org.cyborgcats.subsystem.ActionSubsystem.Action)" class="member-name-link">applyAction</a><wbr>(<a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a>&nbsp;action)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Updates the current action and resets the action timer.</div>
-</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/Encoder.html" title="class in org.cyborgcats.component">Encoder</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#encoder(java.lang.String,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration)" class="member-name-link">encoder</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;conf)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds an <a href="../component/Encoder.html" title="class in org.cyborgcats.component"><code>Encoder</code></a> and registers it with this subsystem.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#end()" class="member-name-link">end</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Disables the action subsystem, applying the disabled action.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/Flywheel.html" title="class in org.cyborgcats.component">Flywheel</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#flywheel(java.lang.String,double,double,double,org.cyborgcats.component.Setpoint.Mode,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" class="member-name-link">flywheel</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;bangbangThreshold,
- double&nbsp;debounceTime,
- <a href="../component/Setpoint.Mode.html" title="enum class in org.cyborgcats.component">Setpoint.Mode</a>&nbsp;mode,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAction()" class="member-name-link">getAction</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds a <a href="../component/Flywheel.html" title="class in org.cyborgcats.component"><code>Flywheel</code></a> and registers it with this subsystem.</div>
-</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAction()" class="member-name-link">getAction</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Returns the current action.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getEndAction()" class="member-name-link">getEndAction</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">gets the current disabled action</div>
-</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/MotorComponent.html" title="class in org.cyborgcats.component">MotorComponent</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#motorComponent(java.lang.String,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" class="member-name-link">motorComponent</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getEndAction()" class="member-name-link">getEndAction</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds a <a href="../component/MotorComponent.html" title="class in org.cyborgcats.component"><code>MotorComponent</code></a> and registers it with this subsystem.</div>
+<div class="block">gets the current disabled action</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#periodic()" class="member-name-link">periodic</a>()</code></div>
@@ -213,14 +177,11 @@ or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Records the current action to telemetry and executes it.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/PositionComponent.html" title="class in org.cyborgcats.component">PositionComponent</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#positionComponent(java.lang.String,double,double,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" class="member-name-link">positionComponent</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;debounceTime,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected &lt;T extends <a href="../component/Component.html" title="interface in org.cyborgcats.component">Component</a>&gt;<br>T</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#register(T)" class="member-name-link">register</a><wbr>(T&nbsp;component)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds a <a href="../component/PositionComponent.html" title="class in org.cyborgcats.component"><code>PositionComponent</code></a> and registers it with this subsystem.</div>
+<div class="block">Registers a component so its inputs are updated every <a href="#periodic()"><code>periodic()</code></a> call, then returns
+it so it can be created and assigned in one line:</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setEndAction(org.cyborgcats.subsystem.ActionSubsystem.Action)" class="member-name-link">setEndAction</a><wbr>(<a href="ActionSubsystem.Action.html" title="class in org.cyborgcats.subsystem">ActionSubsystem.Action</a>&nbsp;action)</code></div>
@@ -233,31 +194,6 @@ or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#start()" class="member-name-link">start</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/Turret.html" title="class in org.cyborgcats.component">Turret</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#turret(java.lang.String,double,double,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration,org.cyborgcats.util.Range,double,int,double,org.cyborgcats.component.DriveState,org.wpilib.math.geometry.Transform3d,org.cyborgcats.io.motor.MotorIOConfiguration)" class="member-name-link">turret</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;debounceTime,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;encoderOneConf,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;encoderTwoConf,
- <a href="../util/Range.html" title="class in org.cyborgcats.util">Range</a>&nbsp;range,
- double&nbsp;tolerance,
- int&nbsp;turretToothCount,
- double&nbsp;k,
- <a href="../component/DriveState.html" title="class in org.cyborgcats.component">DriveState</a>&nbsp;driveState,
- org.wpilib.math.geometry.Transform3d&nbsp;turretOffset,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds a <a href="../component/Turret.html" title="class in org.cyborgcats.component"><code>Turret</code></a> and registers it with this subsystem.</div>
-</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/VelocityComponent.html" title="class in org.cyborgcats.component">VelocityComponent</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#velocityComponent(java.lang.String,double,double,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)" class="member-name-link">velocityComponent</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;debounceTime,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds a <a href="../component/VelocityComponent.html" title="class in org.cyborgcats.component"><code>VelocityComponent</code></a> and registers it with this subsystem.</div>
-</div>
 </div>
 </div>
 </div>
@@ -283,8 +219,7 @@ or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div
 <h3>ActionSubsystem</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">ActionSubsystem</span>()</div>
-<div class="block">Creates an ActionSubsystem with no mechanisms; register components via <a href="#addComponents(org.cyborgcats.component.Component...)"><code>addComponents(Component...)</code></a>
-or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div>
+<div class="block">Creates an ActionSubsystem with no mechanisms; add components with <a href="#register(T)"><code>register(T)</code></a>.</div>
 </div>
 </section>
 </li>
@@ -408,19 +343,6 @@ or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div
 </section>
 </li>
 <li>
-<section class="detail" id="addComponents(org.cyborgcats.component.Component...)">
-<h3>addComponents</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">addComponents</span><wbr><span class="parameters">(<a href="../component/Component.html" title="interface in org.cyborgcats.component">Component</a>...&nbsp;components)</span></div>
-<div class="block">Registers one or more already-constructed components so they're updated by <a href="#periodic()"><code>periodic()</code></a>.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>components</code> - the components to register</dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
 <section class="detail" id="action(java.lang.String,java.lang.Runnable)">
 <h3>action</h3>
 <div class="horizontal-scroll">
@@ -438,162 +360,22 @@ or one of the <code>*Component</code>/<code>encoder</code> factory methods.</div
 </section>
 </li>
 <li>
-<section class="detail" id="motorComponent(java.lang.String,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)">
-<h3>motorComponent</h3>
+<section class="detail" id="register(T)">
+<h3 id="register(org.cyborgcats.component.Component)">register</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/MotorComponent.html" title="class in org.cyborgcats.component">MotorComponent</a></span>&nbsp;<span class="element-name">motorComponent</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</span></div>
-<div class="block">Builds a <a href="../component/MotorComponent.html" title="class in org.cyborgcats.component"><code>MotorComponent</code></a> and registers it with this subsystem.</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="type-parameters">&lt;T extends <a href="../component/Component.html" title="interface in org.cyborgcats.component">Component</a>&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">register</span><wbr><span class="parameters">(T&nbsp;component)</span></div>
+<div class="block">Registers a component so its inputs are updated every <a href="#periodic()"><code>periodic()</code></a> call, then returns
+it so it can be created and assigned in one line:
+
+<pre><code>private final Flywheel shooter = register(new Flywheel(...));
+</code></pre></div>
 <dl class="notes">
+<dt>Type Parameters:</dt>
+<dd><span id="register(T)-type-param-T"><code>T</code> - the component type</span></dd>
 <dt>Parameters:</dt>
-<dd><code>name</code> - unique name used as the AdvantageKit logging key under "mechanisms/"</dd>
-<dd><code>leader</code> - configuration used to build the hardware interface for this motor</dd>
-<dd><code>followers</code> - configurations for hardware interfaces driven with the same control request as
-                 the leader; may be omitted for a single-motor mechanism</dd>
+<dd><code>component</code> - the component to register</dd>
 <dt>Returns:</dt>
-<dd>the newly created and registered <a href="../component/MotorComponent.html" title="class in org.cyborgcats.component"><code>MotorComponent</code></a></dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
-<section class="detail" id="positionComponent(java.lang.String,double,double,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)">
-<h3>positionComponent</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/PositionComponent.html" title="class in org.cyborgcats.component">PositionComponent</a></span>&nbsp;<span class="element-name">positionComponent</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;debounceTime,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</span></div>
-<div class="block">Builds a <a href="../component/PositionComponent.html" title="class in org.cyborgcats.component"><code>PositionComponent</code></a> and registers it with this subsystem.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>name</code> - unique name used as the AdvantageKit logging key under "mechanisms/"</dd>
-<dd><code>threshold</code> - angular tolerance used to determine whether the component is at a target
-                    position</dd>
-<dd><code>debounceTime</code> - how long (in seconds) the component must continuously be within threshold
-                    before the at-position check returns <code>true</code></dd>
-<dd><code>leader</code> - configuration used to build the hardware interface for this motor</dd>
-<dd><code>followers</code> - configurations for hardware interfaces driven with the same control request as
-                    the leader; may be omitted for a single-motor mechanism</dd>
-<dt>Returns:</dt>
-<dd>the newly created and registered <a href="../component/PositionComponent.html" title="class in org.cyborgcats.component"><code>PositionComponent</code></a></dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
-<section class="detail" id="velocityComponent(java.lang.String,double,double,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)">
-<h3>velocityComponent</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/VelocityComponent.html" title="class in org.cyborgcats.component">VelocityComponent</a></span>&nbsp;<span class="element-name">velocityComponent</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;debounceTime,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</span></div>
-<div class="block">Builds a <a href="../component/VelocityComponent.html" title="class in org.cyborgcats.component"><code>VelocityComponent</code></a> and registers it with this subsystem.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>name</code> - unique name used as the AdvantageKit logging key under "mechanisms/"</dd>
-<dd><code>threshold</code> - velocity tolerance used to determine whether the component is at a target
-                    speed</dd>
-<dd><code>debounceTime</code> - how long (in seconds) the component must continuously be within threshold
-                    before the at-velocity check returns <code>true</code></dd>
-<dd><code>leader</code> - configuration used to build the hardware interface for this motor</dd>
-<dd><code>followers</code> - configurations for hardware interfaces driven with the same control request as
-                    the leader; may be omitted for a single-motor mechanism</dd>
-<dt>Returns:</dt>
-<dd>the newly created and registered <a href="../component/VelocityComponent.html" title="class in org.cyborgcats.component"><code>VelocityComponent</code></a></dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
-<section class="detail" id="turret(java.lang.String,double,double,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration,org.cyborgcats.util.Range,double,int,double,org.cyborgcats.component.DriveState,org.wpilib.math.geometry.Transform3d,org.cyborgcats.io.motor.MotorIOConfiguration)">
-<h3>turret</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/Turret.html" title="class in org.cyborgcats.component">Turret</a></span>&nbsp;<span class="element-name">turret</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;debounceTime,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;encoderOneConf,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;encoderTwoConf,
- <a href="../util/Range.html" title="class in org.cyborgcats.util">Range</a>&nbsp;range,
- double&nbsp;tolerance,
- int&nbsp;turretToothCount,
- double&nbsp;k,
- <a href="../component/DriveState.html" title="class in org.cyborgcats.component">DriveState</a>&nbsp;driveState,
- org.wpilib.math.geometry.Transform3d&nbsp;turretOffset,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader)</span></div>
-<div class="block">Builds a <a href="../component/Turret.html" title="class in org.cyborgcats.component"><code>Turret</code></a> and registers it with this subsystem.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>name</code> - unique name used as the AdvantageKit logging key under "mechanisms/"</dd>
-<dd><code>threshold</code> - angular tolerance used to determine whether the turret is at a target
-                    position</dd>
-<dd><code>debounceTime</code> - how long (in seconds) the turret must continuously be within threshold
-                    before the at-position check returns <code>true</code></dd>
-<dd><code>encoderOneConf</code> - configuration for the encoder on the first reduction gear; its sim
-                        implementation is driven off the turret's own rotation automatically</dd>
-<dd><code>encoderTwoConf</code> - configuration for the encoder on the second reduction gear; must have
-                        a different tooth count than encoder one for the CRT solve to be unique</dd>
-<dd><code>range</code> - minimum and maximum angle the turret can rotate to</dd>
-<dd><code>tolerance</code> - how close (in rotations) a CRT candidate must be to encoder two's
-                        reading to be accepted; size to the encoders' combined noise</dd>
-<dd><code>turretToothCount</code> - tooth count of the gear fixed to the turret that both encoder gears
-                        mesh with</dd>
-<dd><code>driveState</code> - suppliers of the robot's field-relative chassis speeds and pose</dd>
-<dd><code>turretOffset</code> - pose of the turret's rotation axis relative to the robot origin</dd>
-<dd><code>leader</code> - configuration used to build the hardware interface for the turret motor</dd>
-<dt>Returns:</dt>
-<dd>the newly created and registered <a href="../component/Turret.html" title="class in org.cyborgcats.component"><code>Turret</code></a></dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
-<section class="detail" id="flywheel(java.lang.String,double,double,double,org.cyborgcats.component.Setpoint.Mode,org.cyborgcats.io.motor.MotorIOConfiguration,org.cyborgcats.io.motor.MotorIOConfiguration...)">
-<h3>flywheel</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/Flywheel.html" title="class in org.cyborgcats.component">Flywheel</a></span>&nbsp;<span class="element-name">flywheel</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- double&nbsp;threshold,
- double&nbsp;bangbangThreshold,
- double&nbsp;debounceTime,
- <a href="../component/Setpoint.Mode.html" title="enum class in org.cyborgcats.component">Setpoint.Mode</a>&nbsp;mode,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>&nbsp;leader,
- <a href="../io/motor/MotorIOConfiguration.html" title="interface in org.cyborgcats.io.motor">MotorIOConfiguration</a>...&nbsp;followers)</span></div>
-<div class="block">Builds a <a href="../component/Flywheel.html" title="class in org.cyborgcats.component"><code>Flywheel</code></a> and registers it with this subsystem.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>name</code> - unique name used as the AdvantageKit logging key under "mechanisms/"</dd>
-<dd><code>threshold</code> - velocity tolerance used to determine whether the shooter is at a target speed</dd>
-<dd><code>bangbangThreshold</code> - velocity tolerance used to decide when to switch from open-loop
-                         spin-up to closed-loop velocity holding</dd>
-<dd><code>debounceTime</code> - how long (in seconds) the shooter must continuously be within threshold
-                         before the at-velocity check returns <code>true</code></dd>
-<dd><code>mode</code> - control mode used to hold velocity once the wheel is at speed</dd>
-<dd><code>leader</code> - configuration used to build the hardware interface for this motor</dd>
-<dd><code>followers</code> - configurations for hardware interfaces driven with the same control request as
-                         the leader; may be omitted for a single-motor shooter</dd>
-<dt>Returns:</dt>
-<dd>the newly created and registered <a href="../component/Flywheel.html" title="class in org.cyborgcats.component"><code>Flywheel</code></a></dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
-<section class="detail" id="encoder(java.lang.String,org.cyborgcats.io.sensor.encoder.EncoderIOConfiguration)">
-<h3>encoder</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/Encoder.html" title="class in org.cyborgcats.component">Encoder</a></span>&nbsp;<span class="element-name">encoder</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/sensor/encoder/EncoderIOConfiguration.html" title="interface in org.cyborgcats.io.sensor.encoder">EncoderIOConfiguration</a>&nbsp;conf)</span></div>
-<div class="block">Builds an <a href="../component/Encoder.html" title="class in org.cyborgcats.component"><code>Encoder</code></a> and registers it with this subsystem.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>name</code> - unique name used as the AdvantageKit logging key under "Sensors/"</dd>
-<dd><code>conf</code> - configuration used to build this encoder's hardware interface</dd>
-<dt>Returns:</dt>
-<dd>the newly created and registered <a href="../component/Encoder.html" title="class in org.cyborgcats.component"><code>Encoder</code></a></dd>
+<dd>the same component</dd>
 </dl>
 </div>
 </section>

@@ -57,6 +57,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
 <ol class="toc-list">
+<li><a href="#sim(java.util.function.Supplier)" tabindex="0">sim(Supplier)</a></li>
 <li><a href="#updateInputs(org.cyborgcats.io.vision.VisionCameraIO.VisionCameraInputs)" tabindex="0">updateInputs(VisionCameraIO.VisionCameraInputs)</a></li>
 <li><a href="#getAllUnreadVisionEstimates()" tabindex="0">getAllUnreadVisionEstimates()</a></li>
 <li><a href="#getVisionResults()" tabindex="0">getVisionResults()</a></li>
@@ -72,7 +73,7 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <dl class="notes">
 <dt>All Known Implementing Classes:</dt>
-<dd><code><a href="VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision">VisionCameraIOAtlas</a>, <a href="VisionCameraIONapaSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIONapaSim</a>, <a href="VisionCameraIOSim.html" title="class in org.cyborgcats.io.vision">VisionCameraIOSim</a>, <a href="VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></code></dd>
+<dd><code><a href="VisionCameraIOUsb.html" title="class in org.cyborgcats.io.vision">VisionCameraIOUsb</a></code></dd>
 </dl>
 <hr>
 <div class="horizontal-scroll">
@@ -105,7 +106,7 @@ and pose estimates.</div>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
 <div id="method-summary-table">
-<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab3" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab3', 3)" class="table-tab">Abstract Methods</button></div>
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab3" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab3', 3)" class="table-tab">Abstract Methods</button><button id="method-summary-table-tab5" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab5', 3)" class="table-tab">Default Methods</button></div>
 <div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
 <div class="summary-table three-column-summary">
 <div class="table-header col-first">Modifier and Type</div>
@@ -117,9 +118,14 @@ and pose estimates.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="../../vision/VisionResult.html" title="class in org.cyborgcats.vision">VisionResult</a>[]</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getVisionResults()" class="member-name-link">getVisionResults</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#updateInputs(org.cyborgcats.io.vision.VisionCameraIO.VisionCameraInputs)" class="member-name-link">updateInputs</a><wbr>(<a href="VisionCameraIO.VisionCameraInputs.html" title="class in org.cyborgcats.io.vision">VisionCameraIO.VisionCameraInputs</a>&nbsp;inputs)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#sim(java.util.function.Supplier)" class="member-name-link">sim</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;org.wpilib.math.geometry.Pose3d&gt;&nbsp;robotPose)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
+<div class="block">Returns the IO to use in simulation in place of this one.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#updateInputs(org.cyborgcats.io.vision.VisionCameraIO.VisionCameraInputs)" class="member-name-link">updateInputs</a><wbr>(<a href="VisionCameraIO.VisionCameraInputs.html" title="class in org.cyborgcats.io.vision">VisionCameraIO.VisionCameraInputs</a>&nbsp;inputs)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">updates recorded vision camera inputs</div>
 </div>
 </div>
@@ -136,6 +142,26 @@ and pose estimates.</div>
 <section class="method-details" id="method-detail">
 <h2>Method Details</h2>
 <ul class="member-list">
+<li>
+<section class="detail" id="sim(java.util.function.Supplier)">
+<h3>sim</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></span>&nbsp;<span class="element-name">sim</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;org.wpilib.math.geometry.Pose3d&gt;&nbsp;robotPose)</span></div>
+<div class="block">Returns the IO to use in simulation in place of this one. Called once by
+<a href="../../component/VisionCamera.html" title="class in org.cyborgcats.component"><code>VisionCamera</code></a> when not running on a real robot.
+
+<p>The default returns <code>this</code>: implementations without a dedicated sim (for example a
+USB camera, which also works on a laptop) run unchanged in simulation. Hardware that only
+exists on the robot should override this and return a simulated camera.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>robotPose</code> - supplier of the simulated robot pose</dd>
+<dt>Returns:</dt>
+<dd>the simulated IO, or <code>this</code> if this IO runs as-is in simulation</dd>
+</dl>
+</div>
+</section>
+</li>
 <li>
 <section class="detail" id="updateInputs(org.cyborgcats.io.vision.VisionCameraIO.VisionCameraInputs)">
 <h3>updateInputs</h3>

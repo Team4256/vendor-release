@@ -97,9 +97,10 @@ loadScripts(document, 'script');</script>
 implements <a href="VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></span></div>
 <div class="block">Vision camera IO for a USB camera plugged straight into the robot controller. Capture and NAPA
 tag detection run natively on a background thread (<a href="../../jni/UsbCameraJNI.html" title="class in org.cyborgcats.jni"><code>UsbCameraJNI</code></a>); pose estimation
-happens here via <a href="../../vision/AprilTagEstimator.html" title="class in org.cyborgcats.vision"><code>AprilTagEstimator</code></a>, the same solve <a href="VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIOAtlas</code></a> uses.
+happens here via <a href="../../vision/AprilTagEstimator.html" title="class in org.cyborgcats.vision"><code>AprilTagEstimator</code></a>, the same solve the Atlas camera IO in the robot
+template uses.
 
-<p>Like <a href="VisionCameraIOAtlas.html" title="class in org.cyborgcats.io.vision"><code>VisionCameraIOAtlas</code></a>, every processed frame updates the logged
+<p>Like the Atlas camera IO, every processed frame updates the logged
 ids/corners/timestamp, including frames with no tags.</div>
 </div>
 </section>
@@ -190,6 +191,9 @@ ids/corners/timestamp, including frames with no tags.</div>
 <div class="inherited-list">
 <h3 id="methods-inherited-from-class-java.lang.Object">Methods inherited from class&nbsp;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#method-summary" title="class or interface in java.lang" class="external-link">Object</a></h3>
 <code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)" title="class or interface in java.lang" class="external-link">equals</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#hashCode()" title="class or interface in java.lang" class="external-link">hashCode</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#toString()" title="class or interface in java.lang" class="external-link">toString</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-org.cyborgcats.io.vision.VisionCameraIO">Methods inherited from interface&nbsp;<a href="VisionCameraIO.html#method-summary" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a></h3>
+<code><a href="VisionCameraIO.html#sim(java.util.function.Supplier)" title="sim(Supplier)">sim</a></code></div>
 </section>
 </li>
 </ul>

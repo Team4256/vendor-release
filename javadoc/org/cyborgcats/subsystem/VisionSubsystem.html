@@ -58,18 +58,20 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#field-detail" tabindex="0">Field Details</a>
 <ol class="toc-list">
+<li><a href="#simRobotPose" tabindex="0">simRobotPose</a></li>
 <li><a href="#cameras" tabindex="0">cameras</a></li>
 </ol>
 </li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
-<li><a href="#%3Cinit%3E()" tabindex="0">VisionSubsystem()</a></li>
+<li><a href="#%3Cinit%3E(java.util.function.Supplier)" tabindex="0">VisionSubsystem(Supplier)</a></li>
 </ol>
 </li>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
 <ol class="toc-list">
 <li><a href="#addCameras(org.cyborgcats.component.VisionCamera...)" tabindex="0">addCameras(VisionCamera...)</a></li>
-<li><a href="#visionCamera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIOConfiguration)" tabindex="0">visionCamera(String, VisionCameraIOConfiguration)</a></li>
+<li><a href="#register(org.cyborgcats.component.VisionCamera)" tabindex="0">register(VisionCamera)</a></li>
+<li><a href="#camera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIO)" tabindex="0">camera(String, VisionCameraIO)</a></li>
 <li><a href="#periodic()" tabindex="0">periodic()</a></li>
 <li><a href="#processSingleTagMesurment(org.cyborgcats.vision.VisionMeasurment)" tabindex="0">processSingleTagMesurment(VisionMeasurment)</a></li>
 <li><a href="#processMultiTagMesurment(org.cyborgcats.vision.VisionMeasurment)" tabindex="0">processMultiTagMesurment(VisionMeasurment)</a></li>
@@ -110,6 +112,9 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color"><code>protected final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayList.html" title="class or interface in java.util" class="external-link">ArrayList</a><wbr>&lt;<a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a>&gt;</code></div>
 <div class="col-second even-row-color"><code><a href="#cameras" class="member-name-link">cameras</a></code></div>
 <div class="col-last even-row-color">&nbsp;</div>
+<div class="col-first odd-row-color"><code>protected final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a><wbr>&lt;org.wpilib.math.geometry.Pose3d&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#simRobotPose" class="member-name-link">simRobotPose</a></code></div>
+<div class="col-last odd-row-color">&nbsp;</div>
 </div>
 </section>
 </li>
@@ -121,7 +126,7 @@ loadScripts(document, 'script');</script>
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">VisionSubsystem</a>()</code></div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.util.function.Supplier)" class="member-name-link">VisionSubsystem</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;org.wpilib.math.geometry.Pose3d&gt;&nbsp;simRobotPose)</code></div>
 <div class="col-last even-row-color">
 <div class="block">Constructs an empty <code>VisionSubsystem</code> with no cameras registered.</div>
 </div>
@@ -144,27 +149,31 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Registers cameras to be updated every <a href="#periodic()"><code>periodic()</code></a> call.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#periodic()" class="member-name-link">periodic</a>()</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected <a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#camera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIO)" class="member-name-link">camera</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+ <a href="../io/vision/VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a>&nbsp;io)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Creates a <a href="../component/VisionCamera.html" title="class in org.cyborgcats.component"><code>VisionCamera</code></a> using this subsystem's simulated robot pose and registers it.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#periodic()" class="member-name-link">periodic</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Reads and logs inputs from all registered vision cameras.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>protected abstract void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#processMultiTagMesurment(org.cyborgcats.vision.VisionMeasurment)" class="member-name-link">processMultiTagMesurment</a><wbr>(<a href="../vision/VisionMeasurment.html" title="class in org.cyborgcats.vision">VisionMeasurment</a>&nbsp;measurment)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>protected abstract void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#processMultiTagMesurment(org.cyborgcats.vision.VisionMeasurment)" class="member-name-link">processMultiTagMesurment</a><wbr>(<a href="../vision/VisionMeasurment.html" title="class in org.cyborgcats.vision">VisionMeasurment</a>&nbsp;measurment)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Called for each measurement that came from multiple AprilTags.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>protected abstract void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#processSingleTagMesurment(org.cyborgcats.vision.VisionMeasurment)" class="member-name-link">processSingleTagMesurment</a><wbr>(<a href="../vision/VisionMeasurment.html" title="class in org.cyborgcats.vision">VisionMeasurment</a>&nbsp;measurment)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>protected abstract void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#processSingleTagMesurment(org.cyborgcats.vision.VisionMeasurment)" class="member-name-link">processSingleTagMesurment</a><wbr>(<a href="../vision/VisionMeasurment.html" title="class in org.cyborgcats.vision">VisionMeasurment</a>&nbsp;measurment)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Called for each measurement that came from a single AprilTag.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#visionCamera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIOConfiguration)" class="member-name-link">visionCamera</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/vision/VisionCameraIOConfiguration.html" title="interface in org.cyborgcats.io.vision">VisionCameraIOConfiguration</a>&nbsp;conf)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Builds a <a href="../component/VisionCamera.html" title="class in org.cyborgcats.component"><code>VisionCamera</code></a> from the given configuration and registers it to be updated
-every <a href="#periodic()"><code>periodic()</code></a> call.</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected <a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#register(org.cyborgcats.component.VisionCamera)" class="member-name-link">register</a><wbr>(<a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a>&nbsp;camera)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Registers a camera so it's updated every <a href="#periodic()"><code>periodic()</code></a> call, then returns it.</div>
 </div>
 </div>
 </div>
@@ -187,6 +196,14 @@ every <a href="#periodic()"><code>periodic()</code></a> call.</div>
 <h2>Field Details</h2>
 <ul class="member-list">
 <li>
+<section class="detail" id="simRobotPose">
+<h3>simRobotPose</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;org.wpilib.math.geometry.Pose3d&gt;</span>&nbsp;<span class="element-name">simRobotPose</span></div>
+</div>
+</section>
+</li>
+<li>
 <section class="detail" id="cameras">
 <h3>cameras</h3>
 <div class="horizontal-scroll">
@@ -203,11 +220,16 @@ every <a href="#periodic()"><code>periodic()</code></a> call.</div>
 <h2>Constructor Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="&lt;init&gt;()">
+<section class="detail" id="&lt;init&gt;(java.util.function.Supplier)">
 <h3>VisionSubsystem</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">VisionSubsystem</span>()</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">VisionSubsystem</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;org.wpilib.math.geometry.Pose3d&gt;&nbsp;simRobotPose)</span></div>
 <div class="block">Constructs an empty <code>VisionSubsystem</code> with no cameras registered.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>simRobotPose</code> - simulated robot pose handed to every camera created with
+                    <a href="#camera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIO)"><code>camera(String, VisionCameraIO)</code></a>; only used in simulation</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -233,19 +255,34 @@ every <a href="#periodic()"><code>periodic()</code></a> call.</div>
 </section>
 </li>
 <li>
-<section class="detail" id="visionCamera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIOConfiguration)">
-<h3>visionCamera</h3>
+<section class="detail" id="register(org.cyborgcats.component.VisionCamera)">
+<h3>register</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></span>&nbsp;<span class="element-name">visionCamera</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- <a href="../io/vision/VisionCameraIOConfiguration.html" title="interface in org.cyborgcats.io.vision">VisionCameraIOConfiguration</a>&nbsp;conf)</span></div>
-<div class="block">Builds a <a href="../component/VisionCamera.html" title="class in org.cyborgcats.component"><code>VisionCamera</code></a> from the given configuration and registers it to be updated
-every <a href="#periodic()"><code>periodic()</code></a> call.</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type"><a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></span>&nbsp;<span class="element-name">register</span><wbr><span class="parameters">(<a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a>&nbsp;camera)</span></div>
+<div class="block">Registers a camera so it's updated every <a href="#periodic()"><code>periodic()</code></a> call, then returns it.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>camera</code> - the camera to register</dd>
+<dt>Returns:</dt>
+<dd>the same camera</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="camera(java.lang.String,org.cyborgcats.io.vision.VisionCameraIO)">
+<h3>camera</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type"><a href="../component/VisionCamera.html" title="class in org.cyborgcats.component">VisionCamera</a></span>&nbsp;<span class="element-name">camera</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+ <a href="../io/vision/VisionCameraIO.html" title="interface in org.cyborgcats.io.vision">VisionCameraIO</a>&nbsp;io)</span></div>
+<div class="block">Creates a <a href="../component/VisionCamera.html" title="class in org.cyborgcats.component"><code>VisionCamera</code></a> using this subsystem's simulated robot pose and registers it.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>name</code> - unique name used as the AdvantageKit logging key under "Vision/"</dd>
-<dd><code>conf</code> - configuration used to build the underlying <a href="../io/vision/VisionCameraIOConfiguration.html" title="interface in org.cyborgcats.io.vision"><code>VisionCameraIOConfiguration</code></a></dd>
+<dd><code>io</code> - hardware interface for the camera; swapped for <a href="../io/vision/VisionCameraIO.html#sim(java.util.function.Supplier)"><code>VisionCameraIO.sim(Supplier)</code></a> in
+            simulation</dd>
 <dt>Returns:</dt>
-<dd>the newly built and registered camera</dd>
+<dd>the newly created and registered camera</dd>
 </dl>
 </div>
 </section>

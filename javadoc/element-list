@@ -3,9 +3,9 @@ org.cyborgcats.componentViz
 org.cyborgcats.energy
 org.cyborgcats.field
 org.cyborgcats.io
+org.cyborgcats.io.encoder
+org.cyborgcats.io.gyro
 org.cyborgcats.io.motor
-org.cyborgcats.io.sensor.encoder
-org.cyborgcats.io.sensor.gyro
 org.cyborgcats.io.vision
 org.cyborgcats.jni
 org.cyborgcats.ssm
